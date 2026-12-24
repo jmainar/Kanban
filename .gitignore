@@ -1,0 +1,5 @@
+/// <reference types="vitest/config" />
+
+node_modules/
+dist/
+*.local
